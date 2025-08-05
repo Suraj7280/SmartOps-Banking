@@ -1,0 +1,72 @@
+[
+  {
+    "id": "CASE001",
+    "status": "Pending",
+    "riskScore": 72,
+    "stage": "Underwriting",
+    "note": "Income verification in progress"
+  },
+  {
+    "id": "CASE002",
+    "status": "Approved",
+    "riskScore": 45,
+    "stage": "Disbursement",
+    "note": "Documents verified"
+  },
+  {
+    "id": "CASE003",
+    "status": "Rejected",
+    "riskScore": 89,
+    "stage": "Underwriting",
+    "note": "High risk due to low credit score"
+  },
+  {
+    "id": "CASE004",
+    "status": "Pending",
+    "riskScore": 60,
+    "stage": "Repayment",
+    "note": "First EMI scheduled"
+  },
+  {
+    "id": "CASE005",
+    "status": "Approved",
+    "riskScore": 52,
+    "stage": "Disbursement",
+    "note": "KYC and salary slip verified"
+  },
+  {
+    "id": "CASE006",
+    "status": "Pending",
+    "riskScore": 65,
+    "stage": "Underwriting",
+    "note": "Bank statement mismatch found"
+  },
+  {
+    "id": "CASE007",
+    "status": "Approved",
+    "riskScore": 38,
+    "stage": "Repayment",
+    "note": "No dues so far"
+  },
+  {
+    "id": "CASE008",
+    "status": "Pending",
+    "riskScore": 77,
+    "stage": "Underwriting",
+    "note": "Aadhaar and PAN mismatch"
+  },
+  {
+    "id": "CASE009",
+    "status": "Approved",
+    "riskScore": 50,
+    "stage": "Disbursement",
+    "note": "Awaiting final sign-off"
+  },
+  {
+    "id": "CASE010",
+    "status": "Rejected",
+    "riskScore": 90,
+    "stage": "Underwriting",
+    "note": "Fraudulent documents detected"
+  }
+]

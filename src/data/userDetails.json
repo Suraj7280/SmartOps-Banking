@@ -1,0 +1,122 @@
+{
+  "CASE001": {
+    "sections": [
+      {
+        "title": "Basic Info",
+        "items": ["Customer: Rajesh", "PAN: XXXX1234Y", "Aadhaar: XXXX XXXX 1234"]
+      },
+      {
+        "title": "SmartOps GenAI Insights",
+        "items": []
+      }
+    ]
+  },
+  "CASE002": {
+    "sections": [
+      {
+        "title": "Basic Info",
+        "items": ["Customer: Meera", "PAN: YYYY4321X", "Aadhaar: YYYY YYYY 4321"]
+      },
+      {
+        "title": "SmartOps GenAI Insights",
+        "items": []
+      }
+    ]
+  },
+  "CASE003": {
+    "sections": [
+      {
+        "title": "Basic Info",
+        "items": ["Customer: Arjun", "PAN: AABB3344C", "Aadhaar: 1234 5678 9012"]
+      },
+      {
+        "title": "SmartOps GenAI Insights",
+        "items": []
+      }
+    ]
+  },
+  "CASE004": {
+    "sections": [
+      {
+        "title": "Basic Info",
+        "items": ["Customer: Kavita", "PAN: DDEE5566F", "Aadhaar: 2345 6789 0123"]
+      },
+      {
+        "title": "SmartOps GenAI Insights",
+        "items": []
+      }
+    ]
+  },
+  "CASE005": {
+    "sections": [
+      {
+        "title": "Basic Info",
+        "items": ["Customer: Mohan", "PAN: GGHH7788I", "Aadhaar: 3456 7890 1234"]
+      },
+      {
+        "title": "SmartOps GenAI Insights",
+        "items": []
+      }
+    ]
+  },
+  "CASE006": {
+    "sections": [
+      {
+        "title": "Basic Info",
+        "items": ["Customer: Sneha", "PAN: JJKK9900L", "Aadhaar: 4567 8901 2345"]
+      },
+      {
+        "title": "SmartOps GenAI Insights",
+        "items": []
+      }
+    ]
+  },
+  "CASE007": {
+    "sections": [
+      {
+        "title": "Basic Info",
+        "items": ["Customer: Rakesh", "PAN: MMNN1122O", "Aadhaar: 5678 9012 3456"]
+      },
+      {
+        "title": "SmartOps GenAI Insights",
+        "items": []
+      }
+    ]
+  },
+  "CASE008": {
+    "sections": [
+      {
+        "title": "Basic Info",
+        "items": ["Customer: Anita", "PAN: PPQQ3344R", "Aadhaar: 6789 0123 4567"]
+      },
+      {
+        "title": "SmartOps GenAI Insights",
+        "items": []
+      }
+    ]
+  },
+  "CASE009": {
+    "sections": [
+      {
+        "title": "Basic Info",
+        "items": ["Customer: Vijay", "PAN: SSTT5566U", "Aadhaar: 7890 1234 5678"]
+      },
+      {
+        "title": "SmartOps GenAI Insights",
+        "items": []
+      }
+    ]
+  },
+  "CASE010": {
+    "sections": [
+      {
+        "title": "Basic Info",
+        "items": ["Customer: Priya", "PAN: VVWW7788X", "Aadhaar: 8901 2345 6789"]
+      },
+      {
+        "title": "SmartOps GenAI Insights",
+        "items": []
+      }
+    ]
+  }
+}
